@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none" width="36" height="36">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Outer triangle lines -->
+  <line x1="18" y1="4" x2="4" y2="30" stroke="#4DFFB4" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
+  <line x1="18" y1="4" x2="32" y2="30" stroke="#4DFFB4" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
+  <line x1="4" y1="30" x2="32" y2="30" stroke="#4DFFB4" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
+  <!-- Center hub spokes -->
+  <line x1="18" y1="4" x2="18" y2="20" stroke="#4DFFB4" stroke-width="0.75" stroke-linecap="round" opacity="0.3"/>
+  <line x1="4" y1="30" x2="18" y2="20" stroke="#4DFFB4" stroke-width="0.75" stroke-linecap="round" opacity="0.3"/>
+  <line x1="32" y1="30" x2="18" y2="20" stroke="#4DFFB4" stroke-width="0.75" stroke-linecap="round" opacity="0.3"/>
+  <!-- Center hub -->
+  <circle cx="18" cy="20" r="2" fill="#4DFFB4" opacity="0.65"/>
+  <!-- Corner nodes -->
+  <circle cx="18" cy="4" r="3.5" fill="#4DFFB4" filter="url(#glow)"/>
+  <circle cx="4" cy="30" r="3.5" fill="#4DFFB4" filter="url(#glow)"/>
+  <circle cx="32" cy="30" r="3.5" fill="#4DFFB4" filter="url(#glow)"/>
+</svg>

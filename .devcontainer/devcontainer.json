@@ -1,0 +1,21 @@
+{
+  "name": "unisoftai",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "bash .devcontainer/init-container.sh",
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": { "label": "website (python3 http.server)" }
+  },
+  "mounts": [
+    "source=${localEnv:HOME}/.claude,target=/home/vscode/.claude,type=bind"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "ritwickdey.LiveServer"
+      ]
+    }
+  },
+  "remoteUser": "vscode"
+}
