@@ -2,6 +2,14 @@
 
 Marketing-webside for Unisoft AI (unisoft.dk). Dette repo er **kundens ejendom** i CoreFlow-arkitekturen — her bor webside og knowledge base-indhold. Selve CoreFlow-produktet (functions, dashboard, widget-kilde) bor i `~/Projects/coreflow`.
 
+# Claude Code Guidelines
+
+## Core Principles
+- **No Silent Assumptions:** Never guess. If requirements, API contracts, or types are ambiguous, stop and ask for clarification.
+- **Simplicity First (KISS):** Avoid over-engineering, unnecessary abstractions, or tactical refactoring. Implement the most direct, standard, and robust solution.
+- **Surgical Changes:** Modify only the code necessary to fulfill the request. Do not rewrite surrounding code or alter style unless explicitly instructed.
+- **Explicit Verification:** Validate changes via testing or execution before declaring a task complete.
+
 ## Rollefordeling i systemkomplekset
 
 | Sted | Rolle |

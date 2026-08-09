@@ -3,282 +3,365 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="UniSoft AI — Spar 10+ timer om ugen med intelligent AI-automatisering. AI-chatbot, mail-robot og SEO-analyse til danske klinikker og webshops.">
-  <title>UniSoft AI — Intelligent AI-automatisering til din virksomhed</title>
+  <meta name="description" content="Automations-Sprinten: På 4 uger får din virksomhed AI-chatbot, mailbot og SEO-analyse — nøglefærdigt, til fast pris (30.000 kr. + moms) og uden abonnement. Data bliver i EU.">
+  <title>Unisoft AI — Frigiv 10+ timer om ugen med Automations-Sprinten</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ─── Nav ──────────────────────────────────────────────────────────────── -->
-  <nav class="nav" id="nav">
+  <!-- ─── Navigation ─────────────────────────────────────────────────────── -->
+  <nav class="nav">
     <div class="nav__inner">
-      <a href="/" class="nav__logo" aria-label="UniSoft AI — forsiden">
+      <a href="index.html" class="nav__logo" aria-label="Unisoft AI — forsiden">
         <img src="assets/logo.svg" alt="" width="32" height="32">
-        <span class="nav__logo-text">UniSoft AI</span>
+        <span class="nav__logo-text">Unisoft AI</span>
       </a>
-      <a href="#contact" class="btn btn--primary">Book gratis demo</a>
+      <button class="nav__burger" aria-label="Menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="nav__links">
+        <a href="index.html#losning" class="nav__link">Løsningen</a>
+        <a href="proces.html" class="nav__link">Sådan foregår det</a>
+        <a href="index.html#pris" class="nav__link">Pris</a>
+        <a href="om.html" class="nav__link">Om</a>
+        <a href="#sundhedstjek" class="btn btn--primary nav__cta">Gratis sundhedstjek</a>
+      </div>
     </div>
   </nav>
 
-  <!-- ─── Hero ─────────────────────────────────────────────────────────────── -->
-  <section class="hero" id="top">
-    <div class="hero__bg" aria-hidden="true">
-      <div class="hero__orb hero__orb--1"></div>
-      <div class="hero__orb hero__orb--2"></div>
-      <div class="hero__orb hero__orb--3"></div>
-      <div class="hero__grid"></div>
-    </div>
+  <main>
 
-    <div class="hero__content">
-      <div class="hero__eyebrow">
-        <span class="tag">CoreFlow — AI til danske virksomheder</span>
-      </div>
-
-      <h1 class="hero__headline">
-        Spar <span class="hero__counter" data-target="10">0</span>+ timer<br>
-        om ugen på mail<br>
-        og kundeservice
-      </h1>
-
-      <p class="hero__subheadline">
-        CoreFlow lærer din virksomhed at kende og håndterer<br>
-        henvendelser, mails og kundeservice — automatisk,<br>
-        præcist og altid til rette tid.
-      </p>
-
-      <div class="hero__ctas">
-        <a href="#contact" class="btn btn--primary btn--large">Book gratis demo</a>
-        <a href="#features" class="btn btn--ghost btn--large">Se hvordan det virker ↓</a>
-      </div>
-    </div>
-
-    <!-- Scrolling ticker -->
-    <div class="hero__ticker" aria-hidden="true">
-      <div class="ticker__track">
-        <span>AI-chatbot</span>
-        <span class="ticker__dot">·</span>
-        <span>Mail-automation</span>
-        <span class="ticker__dot">·</span>
-        <span>SEO-analyse</span>
-        <span class="ticker__dot">·</span>
-        <span>Kundeservice 24/7</span>
-        <span class="ticker__dot">·</span>
-        <span>Dansk AI-support</span>
-        <span class="ticker__dot">·</span>
-        <span>Spare tid</span>
-        <span class="ticker__dot">·</span>
-        <span>Voks smartere</span>
-        <span class="ticker__dot">·</span>
-        <!-- Duplicate for seamless loop -->
-        <span>AI-chatbot</span>
-        <span class="ticker__dot">·</span>
-        <span>Mail-automation</span>
-        <span class="ticker__dot">·</span>
-        <span>SEO-analyse</span>
-        <span class="ticker__dot">·</span>
-        <span>Kundeservice 24/7</span>
-        <span class="ticker__dot">·</span>
-        <span>Dansk AI-support</span>
-        <span class="ticker__dot">·</span>
-        <span>Spare tid</span>
-        <span class="ticker__dot">·</span>
-        <span>Voks smartere</span>
-        <span class="ticker__dot">·</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── Features ─────────────────────────────────────────────────────────── -->
-  <section class="features" id="features">
-    <div class="container">
-      <div class="section-label">Hvad vi tilbyder</div>
-      <h2 class="section-title">Alt hvad din virksomhed behøver</h2>
-
-      <div class="features__grid">
-
-        <article class="feature-card" data-reveal>
-          <span class="feature-card__icon" aria-hidden="true">💬</span>
-          <h3 class="feature-card__title">AI-chatbot</h3>
-          <p class="feature-card__text">
-            En intelligent chatbot der svarer på kundespørgsmål
-            døgnet rundt — baseret på din virksomheds viden og
-            tone of voice. Ingen ventetid. Altid præcist.
-          </p>
-          <div class="feature-card__corner" aria-hidden="true"></div>
-        </article>
-
-        <article class="feature-card" data-reveal>
-          <span class="feature-card__icon" aria-hidden="true">✉️</span>
-          <h3 class="feature-card__title">Mail-robot</h3>
-          <p class="feature-card__text">
-            Automatiseret mailhåndtering der læser, sorterer og
-            besvarer henvendelser — så du kan fokusere på det der
-            virkelig skaber værdi i din forretning.
-          </p>
-          <div class="feature-card__corner" aria-hidden="true"></div>
-        </article>
-
-        <article class="feature-card" data-reveal>
-          <span class="feature-card__icon" aria-hidden="true">🔍</span>
-          <h3 class="feature-card__title">SEO-analyse</h3>
-          <p class="feature-card__text">
-            AI-drevet analyse af din hjemmesides synlighed med
-            konkrete, prioriterede anbefalinger der øger din
-            organiske trafik og dit Google-placering.
-          </p>
-          <div class="feature-card__corner" aria-hidden="true"></div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── Målgruppe ─────────────────────────────────────────────────────────── -->
-  <section class="audience" id="malgruppe">
-    <div class="container">
-      <div class="section-label">Hvem er det til</div>
-      <h2 class="section-title">Bygget til virksomheder<br>der vil vokse smartere</h2>
-
-      <div class="audience__grid">
-
-        <article class="audience-card" data-reveal>
-          <div class="audience-card__emoji" aria-hidden="true">🏥</div>
-          <div class="audience-card__content">
-            <h3 class="audience-card__title">Klinikker</h3>
-            <p class="audience-card__text">
-              Fysioterapi, tandlæger, psykologer og andre sundhedsklinikker —
-              lad AI'en håndtere booking-forespørgsler, generelle spørgsmål
-              og patientkommunikation, mens I fokuserer på behandlingen.
-            </p>
-            <ul class="audience-card__list">
-              <li>Automatisk svar på åbningstider og priser</li>
-              <li>Booking-assistance 24/7</li>
-              <li>Dansk, empatisk kommunikation</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="audience-card" data-reveal>
-          <div class="audience-card__emoji" aria-hidden="true">🛍️</div>
-          <div class="audience-card__content">
-            <h3 class="audience-card__title">Webshops</h3>
-            <p class="audience-card__text">
-              Fra butikker med 100 til 100.000 produkter — CoreFlow
-              håndterer returforespørgsler, ordrestatus og produktspørgsmål
-              automatisk, præcist og på din brands sprog.
-            </p>
-            <ul class="audience-card__list">
-              <li>Svar på ordrestatus og levering</li>
-              <li>Håndtering af returneringer</li>
-              <li>Produktanbefalinger via chat</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ─── CTA ───────────────────────────────────────────────────────────────── -->
-  <section class="cta-section" id="contact">
-    <div class="container">
-      <div class="cta-section__inner" data-reveal>
-        <div class="cta-section__tag">Kom i gang i dag</div>
-        <h2 class="cta-section__title">Klar til at spare tid<br>med intelligent AI?</h2>
-        <p class="cta-section__text">
-          Book en gratis 30-minutters demo og se, hvordan CoreFlow
-          kan automatisere din kundeservice — helt uden binding.
+    <!-- ─── Hero ───────────────────────────────────────────────────────────── -->
+    <header class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="mono-label hero__eyebrow">Automations-Sprint · 4 uger · Fast pris</p>
+        <h1 class="display">Frigiv 10+ administrative timer om ugen.</h1>
+        <p class="lede">
+          På fire uger installerer vi en AI-chatbot, en mailbot og en SEO-analyse
+          i din virksomhed. Nøglefærdigt, til fast pris — og uden abonnement.
+          Bygget på europæisk infrastruktur, så dine data bliver i EU.
         </p>
-        <a href="mailto:heickp@gmail.com?subject=Gratis%20demo%20af%20CoreFlow" class="btn btn--primary btn--large">
-          Book gratis demo →
-        </a>
+        <div class="hero__ctas">
+          <a href="#sundhedstjek" class="btn btn--primary">Få et gratis teknisk sundhedstjek</a>
+          <a href="proces.html" class="btn btn--ghost">Sådan foregår det</a>
+        </div>
+        <p class="hero__hint">
+          <span class="dot" aria-hidden="true"></span>
+          Chatbotten i hjørnet er ikke en demo — den ER produktet. Prøv den.
+        </p>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- ─── Footer ────────────────────────────────────────────────────────────── -->
+    <!-- ─── Spec-strimmel ──────────────────────────────────────────────────── -->
+    <section class="spec-strip" aria-label="Nøgletal">
+      <div class="container">
+        <div class="spec-strip__grid">
+          <div class="spec-item">
+            <div class="spec-item__value">4 uger</div>
+            <div class="spec-item__label">Fra kickoff til drift</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-item__value">30.000 kr.</div>
+            <div class="spec-item__label">Fast pris, + moms</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-item__value">0 kr./md.</div>
+            <div class="spec-item__label">Løbende til Unisoft</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-item__value">100% EU</div>
+            <div class="spec-item__label">Data bliver i Europa</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 01 · Problemet ─────────────────────────────────────────────────── -->
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="mono-label">01 · Problemet</p>
+          <h2 class="section-title">Din tid går til spørgsmål, der allerede har et svar</h2>
+        </div>
+        <div class="problem-list" data-reveal>
+          <div class="problem-row">
+            <span class="problem-row__num">A</span>
+            <div>
+              <h3>Indbakken styrer din dag</h3>
+              <p>De samme henvendelser om priser, åbningstider og levering — besvaret
+                 én ad gangen, mellem alt det andet. Ofte om aftenen, når kunderne
+                 for længst har fundet en anden.</p>
+            </div>
+          </div>
+          <div class="problem-row">
+            <span class="problem-row__num">B</span>
+            <div>
+              <h3>Kunderne spørger, når du har lukket</h3>
+              <p>Størstedelen af dine besøgende kigger forbi uden for åbningstid.
+                 Får de ikke svar med det samme, klikker de videre til konkurrenten.</p>
+            </div>
+          </div>
+          <div class="problem-row">
+            <span class="problem-row__num">C</span>
+            <div>
+              <h3>»AI« lyder som et projekt, du ikke har tid til</h3>
+              <p>Bureauerne taler i buzzwords og timepriser. Du har brug for noget,
+                 der bare virker — installeret af én, der tager ansvaret for, at det gør.</p>
+            </div>
+          </div>
+        </div>
+        <p class="audience-note" data-reveal>
+          Bygget til <strong>klinikker og behandlere</strong>, <strong>lokale håndværkere</strong>
+          og <strong>mindre webshops</strong> — etablerede virksomheder med webtrafik
+          og administrative flaskehalse.
+        </p>
+      </div>
+    </section>
+
+    <!-- ─── 02 · Løsningen ─────────────────────────────────────────────────── -->
+    <section class="section" id="losning">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="mono-label">02 · Løsningen</p>
+          <h2 class="section-title">Én sprint. Tre moduler. Færdigt.</h2>
+          <p class="lede">Automations-Sprinten leverer tre konkrete værktøjer, der arbejder
+             fra dag ét — trænet på din virksomheds egen viden.</p>
+        </div>
+        <div class="card-grid" data-reveal>
+          <article class="card">
+            <span class="card__index">Modul 1</span>
+            <h3>AI-chatbot på din hjemmeside</h3>
+            <p>Svarer dine kunder døgnet rundt ud fra jeres egne priser, ydelser og
+               vilkår — på dansk og i jeres tone.</p>
+            <ul>
+              <li>Svar på sekunder, 24/7</li>
+              <li>Trænet på jeres egen viden</li>
+              <li>Usikre henvendelser sendes videre til et menneske</li>
+            </ul>
+          </article>
+          <article class="card">
+            <span class="card__index">Modul 2</span>
+            <h3>Mailbot til indbakken</h3>
+            <p>Læser indkommende mails, besvarer de rutineprægede og lægger resten
+               klar til dig — sorteret og prioriteret.</p>
+            <ul>
+              <li>Rutinesvar håndteres automatisk</li>
+              <li>Alt om penge og aftaler går til dig</li>
+              <li>Du beholder det sidste ord</li>
+            </ul>
+          </article>
+          <article class="card">
+            <span class="card__index">Modul 3</span>
+            <h3>SEO-analyse af din hjemmeside</h3>
+            <p>En konkret, prioriteret gennemgang af hvad der holder din side nede
+               på Google — og hvad du skal rette først.</p>
+            <ul>
+              <li>Teknisk gennemgang af hele sitet</li>
+              <li>Prioriteret liste, ikke en rapport i skuffen</li>
+              <li>Skrevet så det kan handles på</li>
+            </ul>
+          </article>
+        </div>
+        <p class="price-note" data-reveal>
+          Har din virksomhed brug for mere end de tre moduler, bygger vi også
+          skræddersyet automatisering — det aftales særskilt efter sprinten.
+        </p>
+      </div>
+    </section>
+
+    <!-- ─── 03 · Sådan virker det ──────────────────────────────────────────── -->
+    <section class="section" id="saadan">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="mono-label">03 · Sådan virker det</p>
+          <h2 class="section-title">Fire uger fra første møde til godkendt drift</h2>
+        </div>
+        <div class="card-grid card-grid--4" data-reveal>
+          <article class="card">
+            <span class="card__index">Uge 1</span>
+            <h3>Kortlægning</h3>
+            <p>Kickoff, adgange og indsamling af jeres viden. Vi aftaler de 10
+               testscenarier, løsningen skal bestå.</p>
+          </article>
+          <article class="card">
+            <span class="card__index">Uge 2</span>
+            <h3>Opsætning</h3>
+            <p>Cloud-konti oprettes i jeres navn, chatbot og mailbot installeres,
+               SEO-analysen køres.</p>
+          </article>
+          <article class="card">
+            <span class="card__index">Uge 3</span>
+            <h3>Træning</h3>
+            <p>Botten tilpasses jeres tone og viden. Interne testrunder, indtil
+               svarene sidder rigtigt.</p>
+          </article>
+          <article class="card">
+            <span class="card__index">Uge 4</span>
+            <h3>Accepttest</h3>
+            <p>De 10 aftalte scenarier skal svare korrekt i 3 kørsler i træk.
+               Først da er der leveret — og betalt.</p>
+          </article>
+        </div>
+        <p class="price-note" data-reveal>
+          <a href="proces.html" style="color: var(--accent);">Se hele forløbet uge for uge — og de tre garantier →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ─── 04 · Pris ──────────────────────────────────────────────────────── -->
+    <section class="section" id="pris">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="mono-label">04 · Pris</p>
+          <h2 class="section-title">Fuld transparens. Ingen timesedler, intet abonnement.</h2>
+          <p class="lede">Et bureau tager typisk 100.000+ kr. og afregner pr. time.
+             Sprinten koster det samme for alle — og du ved det, før vi starter.</p>
+        </div>
+        <div class="price-card" data-reveal>
+          <div class="price-card__head">
+            <div>
+              <div class="price-card__amount">30.000 kr. <small>+ moms · fast pris</small></div>
+            </div>
+            <div class="price-card__terms">
+              <div><strong>50%</strong> ved sprintstart</div>
+              <div><strong>50%</strong> ved godkendt accepttest</div>
+              <div><strong>0 kr.</strong> løbende til Unisoft</div>
+            </div>
+          </div>
+          <div class="price-card__body">
+            <div class="price-col">
+              <h3>Inkluderet i prisen</h3>
+              <ul>
+                <li>AI-chatbot, mailbot og SEO-analyse — nøglefærdigt</li>
+                <li>Opsætning af alle cloud-konti i dit navn</li>
+                <li>Træning på din virksomheds egen viden</li>
+                <li>Lukket accepttest: 10 scenarier, 3 kørsler i træk</li>
+                <li>14 dages teknisk garanti efter aflevering</li>
+                <li>Fuldt ejerskab: alt kører på dine egne konti</li>
+              </ul>
+            </div>
+            <div class="price-col price-col--out">
+              <h3>Betaler du selv — direkte til udbyderne</h3>
+              <ul>
+                <li>Cloud-hosting og AI-forbrug (licenser i dit eget navn)</li>
+                <li>Ingen fordyrende mellemled — Unisoft tjener ikke på dit forbrug</li>
+                <li>Opsig eller skift leverandør når som helst; du ejer det hele</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <p class="price-note" data-reveal>
+          Ingen binding, intet abonnement og ingen skjulte tillæg. Går en
+          cloud-tjeneste ned, er det udbyderens SLA, der gælder — alt kører hos
+          etablerede europæiske udbydere.
+        </p>
+      </div>
+    </section>
+
+    <!-- ─── 05 · Om ────────────────────────────────────────────────────────── -->
+    <section class="section" id="om">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="mono-label">05 · Hvem står bag</p>
+          <h2 class="section-title">Bygget af en udvikler — ikke et bureau</h2>
+        </div>
+        <div class="founder" data-reveal>
+          <!-- TODO (åben opgave): erstat pladsholder med Peters fotofil, når den leveres -->
+          <div class="founder__photo" role="img" aria-label="Portrætfoto af Peter Heick — på vej">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="8" r="4" stroke="#6E6E7C" stroke-width="1.2"/>
+              <path d="M4 21c0-4 3.5-6.5 8-6.5s8 2.5 8 6.5" stroke="#6E6E7C" stroke-width="1.2"/>
+            </svg>
+            <span>Foto på vej</span>
+          </div>
+          <div class="founder__body">
+            <h3>Peter Heick</h3>
+            <p class="founder__role">Stifter &amp; udvikler, Unisoft AI</p>
+            <p>
+              Mere end 40 års erfaring med programmering og systemudvikling.
+              Dansk udvikler, der har arbejdet med AI-assisteret udvikling, siden
+              ChatGPT kom i november 2022 — og som bygger med strict TypeScript og
+              deterministisk logik, ikke no-code-værktøjer som Zapier eller Make.
+            </p>
+            <ul class="founder__facts">
+              <li><span class="k">Erfaring</span><span class="v">40+ års programmering og systemudvikling</span></li>
+              <li><span class="k">AI-værktøjer</span><span class="v">AI-assisteret udvikling siden november 2022</span></li>
+              <li><span class="k">Fundament</span><span class="v">Strict TypeScript, deterministisk logik — ingen no-code-genveje</span></li>
+              <li><span class="k">Bevisførelse</span><span class="v">Chatbotten på denne side kører på præcis det system, du køber</span></li>
+            </ul>
+            <a href="om.html" class="btn btn--ghost">Læs hele historien</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 06 · CTA / leadformular ────────────────────────────────────────── -->
+    <section class="cta-band" id="sundhedstjek">
+      <div class="container">
+        <div class="cta-band__inner" data-reveal>
+          <p class="mono-label">06 · Første skridt — helt gratis</p>
+          <h2>Få et gratis teknisk sundhedstjek</h2>
+          <p class="lede">
+            Indtast din hjemmeside og din email. Du får en kort, konkret vurdering
+            af, hvad der kan automatiseres i netop din virksomhed — uden
+            salgsopkald og uden forpligtelser.
+          </p>
+          <form class="lead-form" id="lead-form" data-endpoint="https://local.functions.local.nhost.run/v1/leads" novalidate>
+            <div>
+              <label for="lead-url">Din hjemmeside</label>
+              <input type="url" id="lead-url" name="websiteUrl" placeholder="https://dinvirksomhed.dk" required autocomplete="url" inputmode="url">
+            </div>
+            <div>
+              <label for="lead-email">Din email</label>
+              <input type="email" id="lead-email" name="email" placeholder="dig@dinvirksomhed.dk" required autocomplete="email" inputmode="email">
+            </div>
+            <button type="submit" class="btn btn--primary">Send — og få dit sundhedstjek</button>
+            <p class="form-msg" id="lead-msg" role="status" aria-live="polite"></p>
+          </form>
+          <p class="gdpr-note">
+            Ved at sende accepterer du, at vi bruger din email og hjemmeside-adresse
+            til at udarbejde og fremsende sundhedstjekket. Oplysningerne opbevares
+            sikkert i EU og videregives ikke. Læs mere i vores
+            <a href="privatliv.html">privatlivspolitik</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── Footer ───────────────────────────────────────────────────────────── -->
   <footer class="footer">
     <div class="container">
       <div class="footer__inner">
-        <div class="footer__logo">
-          <img src="assets/logo.svg" alt="UniSoft AI" width="24" height="24">
-          <span class="footer__logo-text">UniSoft AI</span>
+        <div class="footer__brand">
+          <img src="assets/logo.svg" alt="" width="24" height="24">
+          <span>Unisoft AI</span>
         </div>
-        <p class="footer__copy">© 2026 UniSoft AI. Alle rettigheder forbeholdes.</p>
-        <a href="mailto:heickp@gmail.com" class="footer__email">heickp@gmail.com</a>
+        <div class="footer__links">
+          <a href="proces.html">Sådan foregår det</a>
+          <a href="om.html">Om Unisoft AI</a>
+          <a href="privatliv.html">Privatlivspolitik</a>
+          <a href="mailto:kontakt@unisoft.dk">kontakt@unisoft.dk</a>
+        </div>
+        <p class="footer__meta">© 2026 Unisoft AI · unisoft.dk · Data bliver i EU</p>
       </div>
     </div>
   </footer>
 
-  <!-- ─── Chatbot ───────────────────────────────────────────────────────────── -->
+  <!-- ─── Chat-widget (CoreFlow) ───────────────────────────────────────────── -->
   <script>
-    window.CoreFlowConfig = {
-      endpoint: "https://local.functions.local.nhost.run/v1/chat"
-    };
+    window.CoreFlowConfig = { endpoint: "https://local.functions.local.nhost.run/v1/chat" };
   </script>
   <script src="chatbot.js"></script>
-
-  <!-- ─── Page scripts ─────────────────────────────────────────────────────── -->
-  <script>
-    /* Nav scroll state */
-    const nav = document.getElementById('nav');
-    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 20);
-    window.addEventListener('scroll', onScroll, { passive: true });
-
-    /* Page-load hero entrance */
-    window.addEventListener('load', () => {
-      requestAnimationFrame(() => document.body.classList.add('loaded'));
-    });
-
-    /* Counter animation */
-    function animateCounter(el, target, duration) {
-      const start = performance.now();
-      function step(now) {
-        const t = Math.min((now - start) / duration, 1);
-        const ease = 1 - Math.pow(1 - t, 4); /* ease-out quart */
-        el.textContent = Math.round(ease * target);
-        if (t < 1) requestAnimationFrame(step);
-        else el.textContent = target;
-      }
-      requestAnimationFrame(step);
-    }
-
-    const counterEl = document.querySelector('.hero__counter');
-    if (counterEl) {
-      const target = parseInt(counterEl.dataset.target, 10);
-      /* Start after hero entrance animation */
-      setTimeout(() => animateCounter(counterEl, target, 1800), 700);
-    }
-
-    /* Scroll reveal */
-    if ('IntersectionObserver' in window) {
-      const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12 });
-
-      document.querySelectorAll('[data-reveal]').forEach((el) => revealObserver.observe(el));
-    } else {
-      /* Fallback: show all immediately */
-      document.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-visible'));
-    }
-
-    /* Mouse-tracking glow on feature cards */
-    document.querySelectorAll('.feature-card').forEach((card) => {
-      card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mouse-x', (e.clientX - rect.left) + 'px');
-        card.style.setProperty('--mouse-y', (e.clientY - rect.top) + 'px');
-      });
-    });
-  </script>
+  <script src="main.js"></script>
 </body>
 </html>
